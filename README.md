@@ -1,40 +1,34 @@
-# Skybound Explorer — Petualangan 3D
+# REAL WORLD 3D — Jelajahi Dunia Nyata
 
-Selamat datang di Skybound Explorer! Ini adalah game petualangan 3D yang berjalan di browser, termasuk browser Android. Game dibuat dengan HTML, CSS, JavaScript, dan Three.js.
+Game eksplorasi berbasis peta dunia nyata yang berjalan di browser Android dan desktop.
 
 ## Fitur
-- Dunia pulau langit 3D dengan pepohonan, batu, awan, dan pulau-pulau kecil.
-- Karakter penjelajah 3D.
-- 8 kristal bercahaya untuk dikumpulkan.
-- Portal akhir dan layar kemenangan.
-- Joystick sentuh, tombol lompat, dan sembur untuk Android.
-- Kontrol keyboard dan kamera yang dapat diputar untuk komputer.
-- Penghitung kristal, timer, dan tombol jeda.
+- Peta dunia global dengan gaya globe 3D.
+- Data peta OpenStreetMap melalui OpenFreeMap.
+- Bangunan 3D diekstrusi di area yang memiliki data bangunan dan pada tingkat zoom yang sesuai.
+- Pencarian kota, negara, dan tempat di seluruh dunia melalui Nominatim.
+- Mode kamera orang pertama dan orang ketiga.
+- Kontrol joystick sentuh untuk berjalan.
+- Misi mengumpulkan lima titik eksplorasi di sekitar lokasi awal.
+- Tombol globe untuk melihat dunia dari jauh.
+- Tombol lokasi perangkat bersifat opsional dan hanya meminta izin saat ditekan.
 
 ## Cara bermain
-1. Tekan **Mulai Petualangan**.
-2. Gerakkan karakter dengan joystick di kiri layar.
-3. Tekan **Lompat** untuk melompat dan **Sembur** untuk bergerak cepat.
-4. Geser area permainan untuk mengubah arah kamera.
-5. Cari dan sentuh semua 8 kristal biru.
-6. Setelah semua kristal terkumpul, kembali ke portal bercahaya dekat titik awal untuk menyelesaikan permainan.
+1. Buka game dan tekan **Mulai Jelajahi Dunia**.
+2. Gunakan joystick untuk berjalan di peta.
+3. Pilih **Orang pertama** atau **Orang ketiga** untuk mengganti sudut pandang.
+4. Cari kota atau negara melalui kotak pencarian untuk berpindah ke lokasi lain.
+5. Kunjungi lima titik misi yang ditandai simbol ✦.
 
-### Kontrol komputer
-- WASD atau tombol panah: bergerak.
-- Space: lompat.
-- Geser mouse pada area permainan: putar kamera.
+## Data peta dan batasan
+- Peta dasar menggunakan OpenFreeMap dengan data OpenStreetMap.
+- Pencarian tempat menggunakan layanan Nominatim.
+- Detail bangunan 3D bergantung pada kelengkapan data OpenStreetMap di wilayah tersebut. Tidak semua bangunan atau jalan memiliki model 3D, dan tampilannya bukan salinan fotorealistis setiap lokasi.
+- Game memerlukan koneksi internet. Layanan peta publik memiliki kebijakan penggunaan dan batas kapasitas; jangan mengirim permintaan berlebihan.
+- Lokasi awal permainan adalah Surabaya. Gunakan pencarian untuk menjelajahi wilayah lain.
 
-## Menjalankan game
-Game membutuhkan koneksi internet karena modul Three.js dimuat dari CDN jsDelivr.
-
-### Aktifkan GitHub Pages
-1. Buka tab **Settings** repository ini.
-2. Pilih **Pages** pada menu samping.
-3. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
-4. Pilih branch **main** dan folder **/(root)**.
-5. Tekan **Save** dan tunggu proses deployment selesai.
-
-Setelah aktif, alamat game:
+## Menjalankan
+Buka GitHub Pages:
 https://anggapajateman1-netizen.github.io/game-3d./
 
-Jika halaman belum muncul, tunggu beberapa menit lalu muat ulang. Pastikan repository tetap Public.
+Teknologi: HTML, CSS, JavaScript, MapLibre GL JS, OpenFreeMap, dan OpenStreetMap.
