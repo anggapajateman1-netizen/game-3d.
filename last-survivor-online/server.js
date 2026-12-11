@@ -33,8 +33,8 @@ io.on("connection", socket => {
 
   const player = {
     id: socket.id,
-    x: (Math.random() - 0.5) * 8,
-    z: (Math.random() - 0.5) * 8,
+    x: 0,
+    z: 0,
     rot: 0,
     name: "Player" + socket.id.slice(0, 4)
   };
@@ -47,12 +47,8 @@ io.on("connection", socket => {
     if (!state || ![state.x, state.z, state.rot].every(Number.isFinite)) return;
     const now = Date.now();
     const elapsed = Math.max(0.016, Math.min((now - lastMoveAt) / 1000, 0.25));
-    const dx = state.x - player.x;
-    const dz = state.z - player.z;
-    const distance = Math.hypot(dx, dz);
-    const allowed = MAX_SPEED * elapsed + 0.35;
-
-    if (distance > allowed) return;
+    const distance = Math.hypot(state.x - player.x, state.z - player.z);
+    if (distance > MAX_SPEED * elapsed + 0.35) return;
     player.x = Math.max(-WORLD_LIMIT, Math.min(WORLD_LIMIT, state.x));
     player.z = Math.max(-WORLD_LIMIT, Math.min(WORLD_LIMIT, state.z));
     player.rot = Math.atan2(Math.sin(state.rot), Math.cos(state.rot));
